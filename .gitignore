@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and local artifacts
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Deployment / backup artifacts
+*.zip
+*.tar
+*.tar.gz
+backup/
+backups/
